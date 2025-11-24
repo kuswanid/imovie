@@ -17,17 +17,17 @@ Sebuah aplikasi film sederhana yang dibuat menggunakan data dari [TMDB Api](http
 ### 3. Login Screen
 ![Login Screen](/previews/login.png)
 
-### 4. Register Screen
-![Splash Screen](/previews/splash.png)
-
-### 5. Home Screen
+### 4. Home Screen
 ![Home Screen](/previews/home.png)
 
-### 6. Genres Screen
+### 5. Genres Screen
 ![Genres Screen](/previews/genres.png)
 
-### 7. Search Screen
+### 6. Search Screen
 ![Search Screen](/previews/search.png)
+
+### 7. Movie Detail Screen
+![Movie Detail Screen](/previews/movie_detail.png)
 
 ### 8. About Screen
 ![About Screen](/previews/about.png)
