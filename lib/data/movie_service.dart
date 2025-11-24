@@ -26,6 +26,18 @@ class MovieService {
         .toList();
   }
 
+  static Future<List<Movie>> getMoviesByGenre(int genreId) async {
+    final url = Uri.parse(
+      '$BASE_URL/discover/movie?with_genres=$genreId&api_key=$API_KEY',
+    );
+    final response = await http.get(url);
+    final results = (jsonDecode(response.body)['results'] as List? ?? []);
+
+    return results
+        .map((item) => Movie.fromJson(item as Map<String, dynamic>))
+        .toList();
+  }
+
   static Future<List<Movie>> getNowPlayingMovies() async {
     final url = Uri.parse('$BASE_URL/movie/now_playing?api_key=$API_KEY');
     final response = await http.get(url);
@@ -48,6 +60,18 @@ class MovieService {
 
   static Future<List<Movie>> getTrendingMovies() async {
     final url = Uri.parse('$BASE_URL/trending/movie/day?api_key=$API_KEY');
+    final response = await http.get(url);
+    final results = (jsonDecode(response.body)['results'] as List? ?? []);
+
+    return results
+        .map((item) => Movie.fromJson(item as Map<String, dynamic>))
+        .toList();
+  }
+
+  static Future<List<Movie>> searchMovies(String query) async {
+    final url = Uri.parse(
+      '$BASE_URL/search/movie?query=$query&api_key=$API_KEY',
+    );
     final response = await http.get(url);
     final results = (jsonDecode(response.body)['results'] as List? ?? []);
 

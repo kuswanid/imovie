@@ -10,7 +10,17 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListView(
       children: [
-        Text('Find your Favorite movie!'),
+        Padding(
+          padding: const EdgeInsets.only(left: 16, bottom: 16),
+          child: Text(
+            'Find your Favorite movie!',
+            style: TextStyle(
+              color: Colors.white,
+              fontSize: 18,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+        ),
         FutureBuilder(
           future: MovieService.getTrendingMovies(),
           builder: (context, snapshot) {

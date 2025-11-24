@@ -36,6 +36,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   ionicons: ^0.2.2
   http: ^1.6.0
+  flutter_native_splash: ^2.4.7
 
 dev_dependencies:
   flutter_test:
@@ -89,3 +90,13 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+  assets:
+    - assets/logo.png
+
+flutter_native_splash:
+  color: '#151318'
+  image: assets/logo.png
+  android: true
+  android_12:
+    color: '#151318'
+    image: assets/logo.png

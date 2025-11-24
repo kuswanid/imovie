@@ -26,17 +26,34 @@ class MovieDetailScreen extends StatelessWidget {
                     Image.network(
                       'https://image.tmdb.org/t/p/w500${movie.backdropPath}',
                     ),
-                    Text(
-                      movie.title!,
-                      style: TextStyle(color: Colors.white, fontSize: 14),
+                    Padding(
+                      padding: const EdgeInsets.only(left: 16),
+                      child: Text(
+                        movie.title!,
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 20,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
                     ),
-                    Text(
-                      movie.genres!.join(', '),
-                      style: TextStyle(color: Colors.grey),
+                    Padding(
+                      padding: const EdgeInsets.only(left: 16),
+                      child: Text(
+                        movie.genres!.join(', '),
+                        style: TextStyle(color: Colors.grey),
+                      ),
                     ),
-                    Text(
-                      movie.overview!,
-                      style: TextStyle(color: Colors.white),
+                    Padding(
+                      padding: const EdgeInsets.only(
+                        left: 16,
+                        top: 16,
+                        right: 16,
+                      ),
+                      child: Text(
+                        movie.overview!,
+                        style: TextStyle(color: Colors.white),
+                      ),
                     ),
                   ],
                 );

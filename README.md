@@ -1,16 +1,33 @@
 # imovie
 
-A new Flutter project.
+Sebuah aplikasi film sederhana yang dibuat menggunakan data dari [TMDB Api](https://developer.themoviedb.org/docs/getting-started).
 
-## Getting Started
+## Library
+- Data Fetching: [**http**](https://pub.dev/packages/http)
+- Splash Screen: [**flutter_native_splash**](https://pub.dev/packages/flutter_native_splash)
+- Icons: [**ionicons**](https://pub.dev/packages/ionicons)
 
-This project is a starting point for a Flutter application.
+## Previews
+### 1. Splash Screen
+![Splash Screen](/previews/splash.png)
 
-A few resources to get you started if this is your first Flutter project:
+### 2. Register Screen
+![Register Screen](/previews/register.png)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 3. Login Screen
+![Login Screen](/previews/login.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 4. Register Screen
+![Splash Screen](/previews/splash.png)
+
+### 5. Home Screen
+![Home Screen](/previews/home.png)
+
+### 6. Genres Screen
+![Genres Screen](/previews/genres.png)
+
+### 7. Search Screen
+![Search Screen](/previews/search.png)
+
+### 8. About Screen
+![About Screen](/previews/about.png)

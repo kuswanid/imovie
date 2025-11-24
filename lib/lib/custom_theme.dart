@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class CustomTheme {
-  final blueColor = const Color(0xFF3F55C6);
+  final blueColor = const Color.fromARGB(255, 88, 114, 242);
   final yellowColor = const Color(0xFFF39C12);
   final greyColor1 = const Color(0xFF9497AA);
   final darkColor1 = const Color(0xFF151318);
